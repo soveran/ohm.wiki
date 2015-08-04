@@ -10,4 +10,6 @@ Ohm is a library for storing objects in Redis, a persistent key-value database. 
 
 The following projects use Ohm:
 
-[Commenty](http://www.commenty.me)
+* [Commenty](http://www.commenty.me)
+* [openredis](https://openredis.com)
+* [Tynd](https://disque.tynd.co)
