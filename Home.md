@@ -12,4 +12,5 @@ The following projects use Ohm:
 
 * [Commenty](http://www.commenty.me)
 * [openredis](https://openredis.com)
+* [RATP](http://www.ratp.fr)
 * [Tynd](https://disque.tynd.co)
